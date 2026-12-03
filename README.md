@@ -19,17 +19,17 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 
 #### 👨‍💻 I'm currently working on
 
-- [robmorgan/phinx-ui-app](https://github.com/robmorgan/phinx-ui-app) - Simple Web UI that shows the Phinx migration status (today)
-- [robmorgan/agtd](https://github.com/robmorgan/agtd) - ✨ A daemon-backed workspace for coding agents - like tmux, but built for AI-native software development. (6 days ago)
+- [robmorgan/phinx-ui-app](https://github.com/robmorgan/phinx-ui-app) - Simple Web UI that shows the Phinx migration status (1 day ago)
+- [robmorgan/agtd](https://github.com/robmorgan/agtd) - ✨ A daemon-backed workspace for coding agents - like tmux, but built for AI-native software development. (1 week ago)
 - [robmorgan/timestretch-rs](https://github.com/robmorgan/timestretch-rs) - Pure 🦀 Rust audio time-stretching library optimized for electronic dance music. (1 week ago)
 - [robmorgan/sample-node-app](https://github.com/robmorgan/sample-node-app) - Sample Node.js App for use with Google Cloud Build &#43; Cloud Run (1 month ago)
 - [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration. (1 month ago)
 
 #### 🔨 My recent Pull Requests
 
-- [website: docs sidebar highlight, copy buttons and shell highlighting](https://github.com/robmorgan/agtd/pull/109) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (6 days ago)
-- [website: build when Vercel&#39;s previous commit is not in its clone](https://github.com/robmorgan/agtd/pull/108) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (6 days ago)
-- [website: new design system, Risen logo, minimal homepage](https://github.com/robmorgan/agtd/pull/107) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (6 days ago)
+- [website: docs sidebar highlight, copy buttons and shell highlighting](https://github.com/robmorgan/agtd/pull/109) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
+- [website: build when Vercel&#39;s previous commit is not in its clone](https://github.com/robmorgan/agtd/pull/108) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
+- [website: new design system, Risen logo, minimal homepage](https://github.com/robmorgan/agtd/pull/107) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
 - [Make scripts/do-devbox.sh executable](https://github.com/robmorgan/agtd/pull/106) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
 - [fix(core): stop grain synthesis faulting on unbuffered tail samples](https://github.com/robmorgan/timestretch-rs/pull/94) on [robmorgan/timestretch-rs](https://github.com/robmorgan/timestretch-rs) (1 week ago)
 
