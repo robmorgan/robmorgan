@@ -19,7 +19,7 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 
 #### 👨‍💻 I'm currently working on
 
-- [robmorgan/phinx-ui-app](https://github.com/robmorgan/phinx-ui-app) - Simple Web UI that shows the Phinx migration status (4 days ago)
+- [robmorgan/phinx-ui-app](https://github.com/robmorgan/phinx-ui-app) - Simple Web UI that shows the Phinx migration status (5 days ago)
 - [robmorgan/agtd](https://github.com/robmorgan/agtd) - ✨ A daemon-backed workspace for coding agents - like tmux, but built for AI-native software development. (1 week ago)
 - [robmorgan/timestretch-rs](https://github.com/robmorgan/timestretch-rs) - Pure 🦀 Rust audio time-stretching library optimized for electronic dance music. (2 weeks ago)
 - [robmorgan/sample-node-app](https://github.com/robmorgan/sample-node-app) - Sample Node.js App for use with Google Cloud Build &#43; Cloud Run (1 month ago)
@@ -27,11 +27,11 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 
 #### 🔨 My recent Pull Requests
 
+- [agt server install: set up a remote agt server over SSH](https://github.com/robmorgan/agtd/pull/110) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (today)
 - [website: docs sidebar highlight, copy buttons and shell highlighting](https://github.com/robmorgan/agtd/pull/109) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
 - [website: build when Vercel&#39;s previous commit is not in its clone](https://github.com/robmorgan/agtd/pull/108) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
 - [website: new design system, Risen logo, minimal homepage](https://github.com/robmorgan/agtd/pull/107) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
-- [Make scripts/do-devbox.sh executable](https://github.com/robmorgan/agtd/pull/106) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
-- [fix(core): stop grain synthesis faulting on unbuffered tail samples](https://github.com/robmorgan/timestretch-rs/pull/94) on [robmorgan/timestretch-rs](https://github.com/robmorgan/timestretch-rs) (2 weeks ago)
+- [Make scripts/do-devbox.sh executable](https://github.com/robmorgan/agtd/pull/106) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (2 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -45,7 +45,7 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 
 - [robmorgan/timestretch-rs](https://github.com/robmorgan/timestretch-rs) ([v0.17.0](https://github.com/robmorgan/timestretch-rs/releases/tag/v0.17.0), 2 weeks ago) - Pure 🦀 Rust audio time-stretching library optimized for electronic dance music.
 - [robmorgan/agtd](https://github.com/robmorgan/agtd) ([v0.2.1](https://github.com/robmorgan/agtd/releases/tag/v0.2.1), 1 month ago) - ✨ A daemon-backed workspace for coding agents - like tmux, but built for AI-native software development.
-- [robmorgan/metamorph](https://github.com/robmorgan/metamorph) ([v0.2.1](https://github.com/robmorgan/metamorph/releases/tag/v0.2.1), 9 months ago) - Orchestrate parallel Claude Code Agents that coordinate through Git. ✨
+- [robmorgan/metamorph](https://github.com/robmorgan/metamorph) ([v0.2.1](https://github.com/robmorgan/metamorph/releases/tag/v0.2.1), 10 months ago) - Orchestrate parallel Claude Code Agents that coordinate through Git. ✨
 - [robmorgan/infraspec](https://github.com/robmorgan/infraspec) ([v0.2.2](https://github.com/robmorgan/infraspec/releases/tag/v0.2.2), 11 months ago) - ✅ InfraSpec is a tool for testing your AWS infrastructure code in plain English.
 - [robmorgan/sample-node-app](https://github.com/robmorgan/sample-node-app) ([v0.3.0](https://github.com/robmorgan/sample-node-app/releases/tag/v0.3.0), 2 years ago) - Sample Node.js App for use with Google Cloud Build &#43; Cloud Run
 
