@@ -19,7 +19,7 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 
 #### 👨‍💻 I'm currently working on
 
-- [robmorgan/phinx-ui-app](https://github.com/robmorgan/phinx-ui-app) - Simple Web UI that shows the Phinx migration status (5 days ago)
+- [robmorgan/phinx-ui-app](https://github.com/robmorgan/phinx-ui-app) - Simple Web UI that shows the Phinx migration status (6 days ago)
 - [robmorgan/agtd](https://github.com/robmorgan/agtd) - ✨ A daemon-backed workspace for coding agents - like tmux, but built for AI-native software development. (1 week ago)
 - [robmorgan/timestretch-rs](https://github.com/robmorgan/timestretch-rs) - Pure 🦀 Rust audio time-stretching library optimized for electronic dance music. (2 weeks ago)
 - [robmorgan/sample-node-app](https://github.com/robmorgan/sample-node-app) - Sample Node.js App for use with Google Cloud Build &#43; Cloud Run (1 month ago)
@@ -27,7 +27,7 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 
 #### 🔨 My recent Pull Requests
 
-- [agt server install: set up a remote agt server over SSH](https://github.com/robmorgan/agtd/pull/110) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (today)
+- [agt server install: set up a remote agt server over SSH](https://github.com/robmorgan/agtd/pull/110) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 day ago)
 - [website: docs sidebar highlight, copy buttons and shell highlighting](https://github.com/robmorgan/agtd/pull/109) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
 - [website: build when Vercel&#39;s previous commit is not in its clone](https://github.com/robmorgan/agtd/pull/108) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
 - [website: new design system, Risen logo, minimal homepage](https://github.com/robmorgan/agtd/pull/107) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
