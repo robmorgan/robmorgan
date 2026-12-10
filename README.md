@@ -20,17 +20,17 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 #### 👨‍💻 I'm currently working on
 
 - [robmorgan/phinx-ui-app](https://github.com/robmorgan/phinx-ui-app) - Simple Web UI that shows the Phinx migration status (1 week ago)
-- [robmorgan/agtd](https://github.com/robmorgan/agtd) - ✨ A daemon-backed workspace for coding agents - like tmux, but built for AI-native software development. (1 week ago)
+- [robmorgan/agtd](https://github.com/robmorgan/agtd) - ✨ A daemon-backed workspace for coding agents - like tmux, but built for AI-native software development. (2 weeks ago)
 - [robmorgan/timestretch-rs](https://github.com/robmorgan/timestretch-rs) - Pure 🦀 Rust audio time-stretching library optimized for electronic dance music. (2 weeks ago)
 - [robmorgan/sample-node-app](https://github.com/robmorgan/sample-node-app) - Sample Node.js App for use with Google Cloud Build &#43; Cloud Run (1 month ago)
 - [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration. (1 month ago)
 
 #### 🔨 My recent Pull Requests
 
-- [agt server install: set up a remote agt server over SSH](https://github.com/robmorgan/agtd/pull/110) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (2 days ago)
-- [website: docs sidebar highlight, copy buttons and shell highlighting](https://github.com/robmorgan/agtd/pull/109) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
-- [website: build when Vercel&#39;s previous commit is not in its clone](https://github.com/robmorgan/agtd/pull/108) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
-- [website: new design system, Risen logo, minimal homepage](https://github.com/robmorgan/agtd/pull/107) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
+- [agt server install: set up a remote agt server over SSH](https://github.com/robmorgan/agtd/pull/110) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (3 days ago)
+- [website: docs sidebar highlight, copy buttons and shell highlighting](https://github.com/robmorgan/agtd/pull/109) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (2 weeks ago)
+- [website: build when Vercel&#39;s previous commit is not in its clone](https://github.com/robmorgan/agtd/pull/108) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (2 weeks ago)
+- [website: new design system, Risen logo, minimal homepage](https://github.com/robmorgan/agtd/pull/107) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (2 weeks ago)
 - [Make scripts/do-devbox.sh executable](https://github.com/robmorgan/agtd/pull/106) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (2 weeks ago)
 
 #### 🌱 My latest projects
@@ -51,10 +51,10 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 
 #### ⭐ Recent Stars
 
+- [zed-industries/gpui](https://github.com/zed-industries/gpui) - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 (1 day ago)
 - [creack/pty](https://github.com/creack/pty) - PTY interface for Go (2 months ago)
 - [astral-sh/ty](https://github.com/astral-sh/ty) - An extremely fast Python type checker and language server, written in Rust. (2 months ago)
 - [mitchellh/go-libghostty](https://github.com/mitchellh/go-libghostty) - [Mirror] Go bindings for libghostty-vt. Source of truth: https://tangled.org/mitchellh.com/go-libghostty (2 months ago)
 - [nsaintot/cdj3k-emu](https://github.com/nsaintot/cdj3k-emu) - An emulator for the Linux based CDJs in QEMU, with emulated SPI controls, jog LCD, USB, PC-LINK and Pro DJ Link network (3 months ago)
-- [robmorgan/timestretch-rs](https://github.com/robmorgan/timestretch-rs) - Pure 🦀 Rust audio time-stretching library optimized for electronic dance music. (3 months ago)
 
 ![](https://github-readme-stats.vercel.app/api?username=robmorgan&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true)
