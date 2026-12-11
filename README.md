@@ -27,7 +27,7 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 
 #### 🔨 My recent Pull Requests
 
-- [agt server install: set up a remote agt server over SSH](https://github.com/robmorgan/agtd/pull/110) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (3 days ago)
+- [agt server install: set up a remote agt server over SSH](https://github.com/robmorgan/agtd/pull/110) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (4 days ago)
 - [website: docs sidebar highlight, copy buttons and shell highlighting](https://github.com/robmorgan/agtd/pull/109) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (2 weeks ago)
 - [website: build when Vercel&#39;s previous commit is not in its clone](https://github.com/robmorgan/agtd/pull/108) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (2 weeks ago)
 - [website: new design system, Risen logo, minimal homepage](https://github.com/robmorgan/agtd/pull/107) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (2 weeks ago)
@@ -51,7 +51,7 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 
 #### ⭐ Recent Stars
 
-- [zed-industries/gpui](https://github.com/zed-industries/gpui) - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 (1 day ago)
+- [zed-industries/gpui](https://github.com/zed-industries/gpui) - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 (2 days ago)
 - [creack/pty](https://github.com/creack/pty) - PTY interface for Go (2 months ago)
 - [astral-sh/ty](https://github.com/astral-sh/ty) - An extremely fast Python type checker and language server, written in Rust. (2 months ago)
 - [mitchellh/go-libghostty](https://github.com/mitchellh/go-libghostty) - [Mirror] Go bindings for libghostty-vt. Source of truth: https://tangled.org/mitchellh.com/go-libghostty (2 months ago)
