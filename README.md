@@ -20,18 +20,18 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 #### 👨‍💻 I'm currently working on
 
 - [robmorgan/phinx-ui-app](https://github.com/robmorgan/phinx-ui-app) - Simple Web UI that shows the Phinx migration status (2 weeks ago)
-- [robmorgan/agtd](https://github.com/robmorgan/agtd) - ✨ A daemon-backed workspace for coding agents - like tmux, but built for AI-native software development. (2 weeks ago)
+- [robmorgan/agtd](https://github.com/robmorgan/agtd) - ✨ A daemon-backed workspace for coding agents - like tmux, but built for AI-native software development. (3 weeks ago)
 - [robmorgan/timestretch-rs](https://github.com/robmorgan/timestretch-rs) - Pure 🦀 Rust audio time-stretching library optimized for electronic dance music. (3 weeks ago)
 - [robmorgan/sample-node-app](https://github.com/robmorgan/sample-node-app) - Sample Node.js App for use with Google Cloud Build &#43; Cloud Run (1 month ago)
 - [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration. (1 month ago)
 
 #### 🔨 My recent Pull Requests
 
+- [cli: agt wait, to block a script until a session gets somewhere](https://github.com/robmorgan/agtd/pull/112) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (today)
+- [agt new: --prompt/--prompt-file and --detach](https://github.com/robmorgan/agtd/pull/111) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (today)
 - [agt server install: set up a remote agt server over SSH](https://github.com/robmorgan/agtd/pull/110) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
-- [website: docs sidebar highlight, copy buttons and shell highlighting](https://github.com/robmorgan/agtd/pull/109) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (2 weeks ago)
-- [website: build when Vercel&#39;s previous commit is not in its clone](https://github.com/robmorgan/agtd/pull/108) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (2 weeks ago)
-- [website: new design system, Risen logo, minimal homepage](https://github.com/robmorgan/agtd/pull/107) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (2 weeks ago)
-- [Make scripts/do-devbox.sh executable](https://github.com/robmorgan/agtd/pull/106) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (3 weeks ago)
+- [website: docs sidebar highlight, copy buttons and shell highlighting](https://github.com/robmorgan/agtd/pull/109) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (3 weeks ago)
+- [website: build when Vercel&#39;s previous commit is not in its clone](https://github.com/robmorgan/agtd/pull/108) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (3 weeks ago)
 
 #### 🌱 My latest projects
 
