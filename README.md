@@ -19,7 +19,7 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 
 #### 👨‍💻 I'm currently working on
 
-- [robmorgan/agtd](https://github.com/robmorgan/agtd) - ✨ A daemon-backed workspace for coding agents - like tmux, but built for AI-native software development. (6 days ago)
+- [robmorgan/agtd](https://github.com/robmorgan/agtd) - ✨ A daemon-backed workspace for coding agents - like tmux, but built for AI-native software development. (1 week ago)
 - [robmorgan/phinx-ui-app](https://github.com/robmorgan/phinx-ui-app) - Simple Web UI that shows the Phinx migration status (3 weeks ago)
 - [robmorgan/timestretch-rs](https://github.com/robmorgan/timestretch-rs) - Pure 🦀 Rust audio time-stretching library optimized for electronic dance music. (1 month ago)
 - [robmorgan/sample-node-app](https://github.com/robmorgan/sample-node-app) - Sample Node.js App for use with Google Cloud Build &#43; Cloud Run (1 month ago)
@@ -27,11 +27,11 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 
 #### 🔨 My recent Pull Requests
 
-- [Fix seek alignment, bound control work and tighten v0.17.1 quality checks](https://github.com/robmorgan/timestretch-rs/pull/96) on [robmorgan/timestretch-rs](https://github.com/robmorgan/timestretch-rs) (6 days ago)
-- [Bump the version to 0.3.0](https://github.com/robmorgan/agtd/pull/118) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (6 days ago)
-- [install.sh: name agt server upgrade, not its old alias](https://github.com/robmorgan/agtd/pull/117) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (6 days ago)
-- [skills: release, for cutting a version with its docs and website pass](https://github.com/robmorgan/agtd/pull/116) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (6 days ago)
-- [overlay: cut a long host name short in the title](https://github.com/robmorgan/agtd/pull/115) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (6 days ago)
+- [Fix seek alignment, bound control work and tighten v0.17.1 quality checks](https://github.com/robmorgan/timestretch-rs/pull/96) on [robmorgan/timestretch-rs](https://github.com/robmorgan/timestretch-rs) (1 week ago)
+- [Bump the version to 0.3.0](https://github.com/robmorgan/agtd/pull/118) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
+- [install.sh: name agt server upgrade, not its old alias](https://github.com/robmorgan/agtd/pull/117) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
+- [skills: release, for cutting a version with its docs and website pass](https://github.com/robmorgan/agtd/pull/116) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
+- [overlay: cut a long host name short in the title](https://github.com/robmorgan/agtd/pull/115) on [robmorgan/agtd](https://github.com/robmorgan/agtd) (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -43,7 +43,7 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 
 #### 🚀 Latest releases I've contributed to
 
-- [robmorgan/agtd](https://github.com/robmorgan/agtd) ([v0.3.0](https://github.com/robmorgan/agtd/releases/tag/v0.3.0), 6 days ago) - ✨ A daemon-backed workspace for coding agents - like tmux, but built for AI-native software development.
+- [robmorgan/agtd](https://github.com/robmorgan/agtd) ([v0.3.0](https://github.com/robmorgan/agtd/releases/tag/v0.3.0), 1 week ago) - ✨ A daemon-backed workspace for coding agents - like tmux, but built for AI-native software development.
 - [robmorgan/timestretch-rs](https://github.com/robmorgan/timestretch-rs) ([v0.17.0](https://github.com/robmorgan/timestretch-rs/releases/tag/v0.17.0), 1 month ago) - Pure 🦀 Rust audio time-stretching library optimized for electronic dance music.
 - [robmorgan/metamorph](https://github.com/robmorgan/metamorph) ([v0.2.1](https://github.com/robmorgan/metamorph/releases/tag/v0.2.1), 10 months ago) - Orchestrate parallel Claude Code Agents that coordinate through Git. ✨
 - [robmorgan/infraspec](https://github.com/robmorgan/infraspec) ([v0.2.2](https://github.com/robmorgan/infraspec/releases/tag/v0.2.2), 11 months ago) - ✅ InfraSpec is a tool for testing your AWS infrastructure code in plain English.
@@ -51,7 +51,7 @@ production-grade [Google Cloud](https://cloud.google.com/blog/products/devops-sr
 
 #### ⭐ Recent Stars
 
-- [Stijn-Jacobs/cdj-nxs2-qemu](https://github.com/Stijn-Jacobs/cdj-nxs2-qemu) - Pioneer CDJ &amp; XDJ Emulator (today)
+- [Stijn-Jacobs/cdj-nxs2-qemu](https://github.com/Stijn-Jacobs/cdj-nxs2-qemu) - Pioneer CDJ &amp; XDJ Emulator (1 day ago)
 - [zed-industries/gpui](https://github.com/zed-industries/gpui) - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 (2 weeks ago)
 - [creack/pty](https://github.com/creack/pty) - PTY interface for Go (2 months ago)
 - [astral-sh/ty](https://github.com/astral-sh/ty) - An extremely fast Python type checker and language server, written in Rust. (3 months ago)
